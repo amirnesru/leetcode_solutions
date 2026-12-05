@@ -90,6 +90,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 | [0162-find-peak-element](https://github.com/amirnesru/leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amirnesru/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/amirnesru/leetcode_solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
 | [0303-range-sum-query-immutable](https://github.com/amirnesru/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0455-assign-cookies](https://github.com/amirnesru/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0475-heaters](https://github.com/amirnesru/leetcode_solutions/tree/master/0475-heaters) |
@@ -139,6 +140,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 | ------- |
 | [0069-sqrtx](https://github.com/amirnesru/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/amirnesru/leetcode_solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
 | [0367-valid-perfect-square](https://github.com/amirnesru/leetcode_solutions/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/amirnesru/leetcode_solutions/tree/master/0633-sum-of-square-numbers) |
 | [2029-stone-game-ix](https://github.com/amirnesru/leetcode_solutions/tree/master/2029-stone-game-ix) |
@@ -212,6 +214,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/amirnesru/leetcode_solutions/tree/master/2014-longest-subsequence-repeated-k-times) |
 ## Sliding Window
 |  |
@@ -290,4 +293,20 @@ MIT License - Feel free to use these solutions for learning purposes.
 |  |
 | ------- |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/amirnesru/leetcode_solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->

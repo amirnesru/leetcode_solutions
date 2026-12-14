@@ -104,6 +104,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/amirnesru/leetcode_solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1598-crawler-log-folder](https://github.com/amirnesru/leetcode_solutions/tree/master/1598-crawler-log-folder) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/amirnesru/leetcode_solutions/tree/master/1793-maximum-score-of-a-good-subarray) |
+| [1920-build-array-from-permutation](https://github.com/amirnesru/leetcode_solutions/tree/master/1920-build-array-from-permutation) |
 | [2029-stone-game-ix](https://github.com/amirnesru/leetcode_solutions/tree/master/2029-stone-game-ix) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/amirnesru/leetcode_solutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2381-shifting-letters-ii](https://github.com/amirnesru/leetcode_solutions/tree/master/2381-shifting-letters-ii) |
@@ -288,6 +289,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 ## Simulation
 |  |
 | ------- |
+| [1920-build-array-from-permutation](https://github.com/amirnesru/leetcode_solutions/tree/master/1920-build-array-from-permutation) |
 | [2390-removing-stars-from-a-string](https://github.com/amirnesru/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Data Stream
 |  |

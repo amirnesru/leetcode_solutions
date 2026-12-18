@@ -75,6 +75,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 | [0409-longest-palindrome](https://github.com/amirnesru/leetcode_solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/amirnesru/leetcode_solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0917-reverse-only-letters](https://github.com/amirnesru/leetcode_solutions/tree/master/0917-reverse-only-letters) |
+| [1108-defanging-an-ip-address](https://github.com/amirnesru/leetcode_solutions/tree/master/1108-defanging-an-ip-address) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/amirnesru/leetcode_solutions/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1598-crawler-log-folder](https://github.com/amirnesru/leetcode_solutions/tree/master/1598-crawler-log-folder) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/amirnesru/leetcode_solutions/tree/master/2014-longest-subsequence-repeated-k-times) |

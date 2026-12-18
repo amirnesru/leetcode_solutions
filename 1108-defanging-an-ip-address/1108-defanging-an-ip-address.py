@@ -4,6 +4,6 @@ class Solution:
         for i in address:
             if i == ".":
                 s+= "[.]"
-            else:
-                s+=i
-        return s        
+            else :
+                s += i
+        return s       

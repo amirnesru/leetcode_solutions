@@ -140,6 +140,7 @@ MIT License - Feel free to use these solutions for learning purposes.
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/amirnesru/leetcode_solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/amirnesru/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/amirnesru/leetcode_solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
@@ -312,4 +313,8 @@ MIT License - Feel free to use these solutions for learning purposes.
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/amirnesru/leetcode_solutions/tree/master/0204-count-primes) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/amirnesru/leetcode_solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
